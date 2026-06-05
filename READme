@@ -1,0 +1,134 @@
+Dataset Analysis & Visualization
+📌 Project Overview
+This project is part of the Decode Labs Data Analytics Internship Program. The objective of this project is to analyze a dataset and extract meaningful insights using Python.
+The project focuses on understanding patterns, trends, distributions, and outliers within the dataset through descriptive statistics and data visualization techniques.
+🎯 Objective
+The primary objectives of this project are:
+Calculate basic statistical measures
+Analyze data distributions
+Identify trends and patterns
+Detect outliers
+Generate visualizations
+Summarize key insights from the dataset
+🛠 Technologies Used
+The following technologies and libraries were used:
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+OpenPyXL
+Visual Studio Code (VS Code)
+
+Files Description
+Dataset for Data Analytics.xlsx
+Original dataset used for analysis.
+analyze_data.py
+Python script used to perform statistical analysis and visualization.
+analysis_output.txt
+Contains summary statistics and key observations.
+Distribution Charts
+Histograms showing data distributions.
+Boxplots
+Visualizations used to identify outliers.
+🔄 Analysis Process
+1. Load Dataset
+The dataset was imported into a Pandas DataFrame.
+import pandas as pd
+
+df = pd.read_excel("Dataset for Data Analytics.xlsx")
+2. Dataset Inspection
+Basic information about the dataset was examined.
+df.info()
+df.head()
+3. Descriptive Statistics
+Basic statistics were calculated.
+df.describe()
+The following metrics were generated:
+Count
+Mean
+Median
+Minimum
+Maximum
+Standard Deviation
+4. Missing Value Analysis
+Missing values were identified.
+df.isnull().sum()
+5. Distribution Analysis
+Histograms were created to understand how data is distributed.
+plt.hist(df["TotalPrice"])
+plt.show()
+6. Outlier Detection
+Boxplots were used to identify extreme values.
+sns.boxplot(x=df["TotalPrice"])
+plt.show()
+7. Trend Analysis
+Relationships and trends were explored using statistical summaries and visualizations.
+Examples:
+Product sales trends
+Quantity distribution
+Revenue patterns
+Customer purchasing behavior
+📈 Results
+The analysis successfully generated:
+Descriptive statistics
+Distribution visualizations
+Outlier detection charts
+Trend identification
+Summary observations
+📊 Sample Statistics
+Total Records : 1200
+
+Quantity
+Mean      : 2.95
+Minimum   : 1
+Maximum   : 5
+
+UnitPrice
+Mean      : 356.41
+Minimum   : 11.39
+Maximum   : 699.93
+
+ItemsInCart
+Mean      : 5.48
+Minimum   : 1
+Maximum   : 10
+
+TotalPrice
+Mean      : 1053.97
+Minimum   : 11.39
+Maximum   : 3456.40
+🔍 Key Observations
+Dataset contains 1200 records.
+Average quantity purchased is approximately 3 items.
+Average unit price is around ₹356.
+Average total transaction value is approximately ₹1054.
+Some transactions have significantly higher values indicating potential outliers.
+Customer purchasing behavior varies across products.
+Product pricing shows a wide distribution range.
+Sales data demonstrates meaningful business patterns.
+🎓 Learning Outcomes
+Through this project, the following concepts were learned:
+Data Analysis Techniques
+Descriptive Statistics
+Data Visualization
+Outlier Detection
+Trend Analysis
+Analytical Thinking
+Business Insight Generation
+Data Interpretation
+🚀 How to Run the Project
+Step 1: Install Dependencies
+pip install pandas numpy matplotlib seaborn openpyxl
+Step 2: Run Analysis Script
+python analyze_data.py
+Step 3: View Results
+Generated outputs:
+analysis_output.txt
+and visualization files:
+Quantity_distribution.png
+Quantity_boxplot.png
+TotalPrice_distribution.png
+TotalPrice_boxplot.png
+
+This project demonstrates how statistical analysis and data visualization can be used to understand datasets, identify trends, detect outliers, and generate meaningful insights. The resulting analysis provides a strong foundation for data-driven decision-making and further business intelligence activities.
